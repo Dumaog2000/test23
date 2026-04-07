@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Home - True Kitchen PH</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 🔐 CHECK LOGIN -->
+    <script>
+        let user = localStorage.getItem("loggedInUser");
+        if (!user) {
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="left-nav">
+        <a href="javascript:void(0);" onclick="logout()">Log Out</a>
+        <img src="Picture1.jpg" class="nav-logo">
+    </div>
+
+    <div class="nav-links">
+        <a href="#" class="active">HOME</a>
+       <a href="menu.html">MENU</a>
+      
+        <a href="#">ABOUT</a>
+        <a href="#">CONTACT</a>
+    </div>
+</div>
+
+<!-- HERO SECTION -->
+<div class="home-section">
+
+    <div class="home-content">
+
+        <h1>Welcome to True Kitchen PH</h1>
+        
+
+        <!-- 👤 USER NAME WITH WAVE -->
+        <h3 id="welcomeUser">
+            Hello, <span id="username"></span> 
+            <span class="wave">✋</span>
+        </h3>
+
+        <div class="message-box">
+            Enjoy delicious meals made with real ingredients 
+            and true passion for cooking.
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<!-- ✅ ONLY THIS SCRIPT (IMPORTANT) -->
+<script>
+    showUser(); // 🔥 this handles username + wave
+</script>
+
+</body>
+</html>

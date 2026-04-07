@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Receipt - True Kitchen PH</title>
+<link rel="stylesheet" href="receipt.css">
+</head>
+<body>
+
+<div class="receipt-container">
+
+    <div class="receipt-card">
+
+        <!-- HEADER -->
+        <div class="receipt-header">
+            <img src="Picture1.jpg" class="logo">
+            <h1>True Kitchen PH</h1>
+            <p class="tagline">Fine Food, Fast Delivery</p>
+        </div>
+
+        <!-- CUSTOMER INFO -->
+        <div class="customer-info">
+            <p><strong>Customer:</strong> <span id="receiptName"></span></p>
+            <p><strong>Address:</strong> <span id="receiptAddress"></span></p>
+            <p><strong>Contact:</strong> <span id="receiptNumber"></span></p>
+        </div>
+
+        <hr>
+
+        <!-- ORDER -->
+        <div class="order-summary">
+            <h2>Order Summary</h2>
+            <ul id="receiptItems"></ul>
+        </div>
+
+        <hr>
+
+        <!-- TOTAL -->
+        <div class="total">
+            <p><strong>Total:</strong> <span id="receiptTotal">₱0</span></p>
+        </div>
+
+        <!-- NOTE -->
+        <p class="payment-note">
+            Please prepare the amount of <span id="receiptTotalNote">₱0</span> upon delivery.
+        </p>
+
+        <p class="thank-you">
+            Thank you for choosing <strong>True Kitchen PH</strong>!
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="receipt-actions">
+            <button onclick="goHome()">🏠 Back to Home</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="receipt.js"></script>
+</body>
+</html>

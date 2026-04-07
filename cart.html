@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Cart - True Kitchen PH</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        let user = localStorage.getItem("loggedInUser");
+        if (!user) {
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="left-nav">
+       <a href="menu.html">Back to Menu</a>
+        <img src="Picture1.jpg" class="nav-logo">
+    </div>
+
+   <div class="nav-links">
+        
+        <a href="cart.html">CART</a>
+        
+    </div>
+</div>
+
+</div>
+
+<!-- CART -->
+<div class="cart-section">
+
+    <h1 class="menu-title">Your Cart</h1>
+
+    <!-- HEADER -->
+    <div class="cart-header">
+        <div>ITEM</div>
+        <div>QTY</div>
+        <div>PRICE</div>
+        <div>SUBTOTAL</div>
+        <div></div>
+    </div>
+
+    <!-- ITEMS -->
+    <div id="cartItems"></div>
+
+    <!-- TOTAL SUMMARY -->
+    <div class="cart-footer">
+        <h2 id="totalPrice">TOTAL: ₱0</h2>
+        <!-- CHECKOUT -->
+<button class="checkout-btn" onclick="window.location.href='checkout.html'">
+    CHECKOUT ORDER
+</button>
+</div>
+<script src="script.js"></script>
+
+<script>
+    displayCart();
+</script>
+
+</body>
+</html>

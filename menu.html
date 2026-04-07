@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Menu - True Kitchen PH</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!--  LOGIN CHECK -->
+    <script>
+        let user = localStorage.getItem("loggedInUser");
+        if (!user) {
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="left-nav">
+        <a href="javascript:void(0);" onclick="logout()"></a>
+        <a href="home.html"> Back To Home</a>
+        <img src="Picture1.jpg" class="nav-logo">
+    </div>
+
+    <div class="nav-links">
+        
+        <a href="menu.html" class="active">MENU</a>
+         <a href="cart.html">Go to Cart</a>
+    </div>
+</div>
+
+<!-- SECTION 1  -->
+<div class="menu-section">
+
+    <h1 class="menu-title">Main Meals</h1>
+
+    <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="chicken-adobo.jpg">
+            <h3>Chicken Adobo</h3>
+            <p>Tender chicken simmered in a rich blend of soy sauce, vinegar, garlic, and spices.</p>
+            <span>₱120</span>
+          <button onclick="addToCart('Chicken Adobo', 120)">Add to Cart</button>
+        </div>
+        
+<div class="menu-card">
+            <img src="Beef-Mechado.jpg">
+            <h3>Beef Mechado</h3>
+            <p>Slow-cooked beef in a savory tomato sauce with potatoes and carrots.</p>
+            <span>₱160</span>
+          <button onclick="addToCart('Beef Mechado', 160)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="cook-sinigang.jpg">
+            <h3>Pork Sinigang</h3>
+            <p>Tangy and savory sour soup with meat and vegetables</p>
+            <span>₱150</span>
+            <button onclick="addToCart('Pork Sinigang', 150)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Grilled-Liempo.jpeg">
+            <h3>Grilled Liempo</h3>
+            <p>Juicy marinated pork belly grilled to smoky perfection.</p>
+            <span>₱170</span>
+           <button onclick="addToCart('Grilled Liempo', 170)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="menu-section">
+
+   <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Bistik Tagalog.jpg">
+            <h3>Bistik Tagalog</h3>
+            <p>Thinly sliced beef cooked in soy sauce, calamansi, and topped with onions.</p>
+            <span>₱160</span>
+          <button onclick="addToCart('Bistik Tagalog', 160)">Add to Cart</button>
+        </div>
+<div class="menu-card">
+            <img src="Bangus Sinigang sa Miso.jpg">
+            <h3>Bangus Sinigang sa Miso</h3>
+            <p>Tangy and savory sour soup with bangus (milkfish) and vegetables</p>
+            <span>₱150</span>
+          <button onclick="addToCart('Bangus Sinigang sa Miso', 150)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="Chicken Inasal.jpg">
+            <h3>Chicken Inasal</h3>
+            <p>Grilled chicken marinated with lemongrass and calamansi</p>
+            <span>₱140</span>
+            <button onclick="addToCart('Chicken Inasal', 140)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Kare-Kare.webp">
+            <h3>Kare-Kare</h3>
+            <p>Rich peanut stew with tender meat and vegetables, served with bagoong.</p>
+            <span>₱200</span>
+           <button onclick="addToCart('Kare-Kare', 200)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+<!-- MENU SECTION 2-->
+<div class="menu-section">
+
+    <h1 class="menu-title">Snacks / Fast Food
+</h1>
+
+    <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Burger with Longganisa Patty.webp">
+            <h3>Burger Longganisa Patty</h3>
+            <p>Sweet and garlicky Filipino sausage in a soft bun with fresh toppings.</p>
+            <span>₱90</span>
+          <button onclick="addToCart('Burger Longganisa Patty', 90)">Add to Cart</button>
+        </div>
+<div class="menu-card">
+            <img src="Cheese Puto.jpg">
+            <h3>Cheese Puto</h3>
+            <p>Soft steamed rice cakes topped with melted cheese.</p>
+            <span>₱50</span>
+          <button onclick="addToCart('Cheese Puto', 50)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="Lumpiang Shanghai.jpg">
+            <h3>Lumpiang Shanghai(6 pcs)</h3>
+            <p>Crispy bite-sized spring rolls filled with seasoned pork.</p>
+            <span>₱80</span>
+            <button onclick="addToCart('Lumpiang Shanghai', 80)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Fried Chicken Wings.jpg">
+            <h3>Fried Chicken Wings</h3>
+            <p>Crispy fried chicken wings with your choice of sauce</p>
+            <span>₱90</span>
+           <button onclick="addToCart('Fried Chicken Wings', 90)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+<!-- MENU SECTION -->
+<div class="menu-section">
+
+   <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Hotdog on Stick.jpg">
+            <h3>Hotdog on Stick(6 pcs)</h3>
+            <p>Classic Filipino-style red hotdog served on a stick.</p>
+            <span>₱50</span>
+          <button onclick="addToCart('Hotdog on Stick', 50)">Add to Cart</button>
+        </div>
+<div class="menu-card">
+            <img src="Corn Dog with Cheese.jpg">
+            <h3>Corn Dog with Cheese(6 pcs)</h3>
+            <p>Crispy battered hotdog with a cheesy center.</p>
+            <span>₱75</span>
+          <button onclick="addToCart('Corn Dog with Cheese', 75)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="Chicharon Bulaklak.jpg">
+            <h3>Chicharon Bulaklak</h3>
+            <p>Deep-fried pork intestine (crispy favorite)</p>
+            <span>₱130</span>
+            <button onclick="addToCart('Chicharon Bulaklak', 130)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Nachos with Tocino.jpg">
+            <h3>Nachos with Tocino</h3>
+            <p>Crispy nachos with delicious tocino topping</p>
+            <span>₱110</span>
+           <button onclick="addToCart('Nachos with Tocino', 110)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+<!-- MENU SECTION -->
+<div class="menu-section">
+
+    <h1 class="menu-title">Filipino Delicacies
+</h1>
+
+    <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Bibingka.jpg">
+            <h3>Bibingka(3 pcs)</h3>
+            <p>Traditional Filipino rice cake with cheese</p>
+            <span>₱50</span>
+          <button onclick="addToCart('Bibingka', 50)">Add to Cart</button>
+        </div>
+<div class="menu-card">
+            <img src="Sapin-Sapin.jpg">
+            <h3>Sapin-Sapin</h3>
+            <p>Traditional Filipino layered rice cake</p>
+            <span>₱60</span>
+          <button onclick="addToCart('Sapin-Sapin', 60)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="Maja Blanca.webp">
+            <h3>Maja Blanca</h3>
+            <p>Traditional Filipino rice cake with coconut milk</p>
+            <span>₱100</span>
+            <button onclick="addToCart('Maja Blanca', 100)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Ube Halaya.jpg">
+            <h3>Ube Halaya</h3>
+            <p>Traditional Filipino dessert with ube (purple yam)</p>
+            <span>₱90</span>
+            <button onclick="addToCart('Ube Halaya', 90)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MENU SECTION -->
+<div class="menu-section">
+
+    <h1 class="menu-title">Drinks
+</h1>
+
+    <div class="menu-container">
+
+        <!-- ITEM -->
+        <div class="menu-card">
+            <img src="Chocolate Tsokolate.jpg">
+            <h3>Chocolate Tsokolate</h3>
+            <p>Filipino hot chocolate made with tablea</p>
+            <span>₱80</span>
+          <button onclick="addToCart('Chocolate Tsokolate', 80)">Add to Cart</button>
+        </div>
+<div class="menu-card">
+            <img src="Mango Shake.jpg">
+            <h3>Mango Shake</h3>
+            <p>Delicious mango shake with a hint of creaminess</p>
+            <span>₱100</span>
+          <button onclick="addToCart('Mango Shake', 100)">Add to Cart</button>
+        </div>
+        <div class="menu-card">
+            <img src="Buko Juice.jpg">
+            <h3>Buko Juice</h3>
+            <p>Refreshing coconut juice with a hint of sweetness</p>
+            <span>₱60</span>
+            <button onclick="addToCart('Buko Juice', 60)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Sago’t Gulaman.jpg">
+            <h3>Sago’t Gulaman</h3>
+            <p>Traditional Filipino dessert with sago and gulaman</p>
+            <span>₱50</span>
+            <button onclick="addToCart('Sago’t Gulaman', 50)">Add to Cart</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+<div id="toast" class="toast">Item added to cart ✓</div>
+</body>
+</html>
